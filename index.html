@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Luxe Bloom</title>
+  </head>
+  <body>
+    <header>
+      <h2>Menu🏡</h2>
+      <h1 id="overskrift">Luxe Bloom</h1>
+      <p>💎 <span id="diamant">0</span></p>
+    </header>
+    <main>
+      <section id="menu">
+        <div class="flexKnapper">
+          <button onclick="makeup()">15💎 MAKEUP💄</button>
+          <button onclick="outfit()">10💎 OUTFIT👗</button>
+          <button onclick="nails()">5💎 NAILS💅🏻</button>
+          <button onclick="clickme()">CLICK ME +1 💎</button>
+          <button onclick="diamant()">100💎 AUTO</button>
+        </div>
+      </section>
+      <section id="mainframe">
+        <img
+          id="bilde"
+          src="images/luxes.jpg"
+          alt="Luxe Bloom"
+          width="600"
+          height="800"
+        />
+        <div class="bokstekst">
+          <p>MAKEUP: <span id="klikkmakeup">0</span></p>
+          <p>OUTFIT: <span id="klikkoutfit">0</span></p>
+          <p>NAILS: <span id="klikknails">0</span></p>
+            <button id="sellButton" onclick="sellPro()">SELL PRODUCT</button>
+          </section>
+        </div>
+      </section>
+      <section id="stats">
+        <div class="square">
+          <h2>Statestikk</h2>
+
+          <p><b>MAKEUP:</b><span> +20pts </span></p>
+          <p><b>OUTFIT:</b><span> +15pts</span></p>
+          <p><b>NAILS:</b><span> +10pts</span></p>
+          <p><b>TOTAL POINTS:</b><span id="totalPoints"> 0</span></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>2025 Luxe Bloom by Mila Silva</p>
+    </footer>
+  </body>
+</html>
+<script src="javascript/meny.js"></script>

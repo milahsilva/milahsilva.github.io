@@ -1,0 +1,194 @@
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem;
+  background-color: rgb(255, 182, 193);
+  box-shadow: black 5px 5px 15px;
+  border-radius: 10px;
+}
+footer {
+  background-color: rgb(255, 182, 193);
+  display: flex;
+  box-shadow: black 5px 5px 15px;
+  justify-content: center;
+  border-radius: 10px;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem;
+}
+main {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px;
+  gap: 1rem;
+}
+section {
+  display: flex;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 100%;
+}
+img {
+  border-radius: 30px;
+  box-shadow: rgb(7, 4, 7) 5px 5px 15px;
+  display: flex;
+  margin-inline: 1rem;
+  margin-block-end: 2rem;
+  height: 500px;
+  justify-self: center;
+  justify-content: space-around;
+  border: 3px solid black;
+}
+button {
+  border-radius: 7px;
+  background-color: rgb(254, 145, 200);
+  border: none;
+  padding: 15px 30px;
+  font-size: 27px;
+  font-family: initial;
+  width: 300px;
+  margin-block-end: 0.5rem;
+  height: 80px;
+  justify-content: right; /*on the bottom right of the diamond*/
+}
+button:hover {
+  background-color: rgb(234, 49, 141);
+  box-shadow: black 2px 2px 5px;
+  color: white;
+  text-shadow: black 5px 3px 8px;
+  border: 1px solid black;
+}
+p {
+  font-family: cursive;
+  font-style: italic;
+  font-size: 40px;
+  justify-content: center;
+  color: black;
+  display: flex;
+  font-style: black 2px 2px 5px;
+}
+h2 {
+  font-family: cursive;
+  font-style: italic;
+  font-size: 40px;
+  justify-content: center;
+  color: black;
+  display: flex;
+  font-style: black 2px 2px 5px;
+}
+h1 {
+  font-family: "Brush Script MT", cursive;
+  font-size: 100px;
+  font-style: italic;
+  color: rgb(255, 105, 180);
+  justify-self: center;
+  text-shadow: black 2px 2px 5px;
+}
+body {
+  text-align: center;
+  background-color: rgb(255, 228, 225);
+  margin: 4;
+  padding: 3;
+
+  color: #000000;
+  justify-items: center;
+  justify-content: center;
+}
+.flexKnapper {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+#menu {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  /* width: 150px; */
+}
+.square {
+  border: 4px solid black;
+  border-radius: 30px;
+  padding: 1rem; /* Internal space for text */
+  width: 400px; /* Square width */
+  min-height: 500px; /* Minimum height to fit the text */
+  height: 260px;
+  box-shadow: black 6px 5px 15px;
+  background-color: rgb(245, 120, 230);
+  font-family: "Brush Script MT", cursive;
+  text-align: center;
+  box-sizing: border-box;
+  justify-self: right;
+  justify-content: center;
+}
+span {
+  font-family: "Courier New", Courier, monospace;
+  font-style: italic;
+  font-size: 29px;
+  justify-content: center;
+  color: black;
+  text-align: left; /* Aligns text to the right */
+  letter-spacing: 3px;
+}
+b {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-style: italic;
+  font-size: 26px;
+  justify-content: center;
+  color: black;
+  letter-spacing: 3px;
+  text-align: left; /* Aligns text to the left*/
+}
+#stats {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  /* width: 200px; */
+  height: 300px;
+}
+#mainframe {
+  flex-direction: column;
+}
+.bokstekst {
+  background-color: rgb(255, 105, 180);
+  box-shadow: black 5px 6px 9px;
+  padding: 5px;
+  border: 3px solid black;
+  border-radius: 30px;
+  padding: 1rem; /* Internal space for text */
+  text-align: center;
+  box-sizing: content-box;
+  justify-self: right;
+  justify-content: center;
+  margin-block-end: 2rem;
+  /* width: 150px; */
+}
+.bokstekst p {
+  margin: 1;
+  color: black;
+  font-size: 27px;
+  font-family: initial;
+  padding: 8px;
+  text-shadow: black 1px 1px 1px;
+}
+#sellButton {
+  color: black;
+  background-color: rgb(255, 182, 193);
+  border-radius: 7px;
+  border: none;
+  padding: 15px 30px;
+  font-size: 27px;
+  font-family: initial;
+  width: 300px;
+  margin-block-end: 0.5rem;
+  height: 80px;
+  justify-content: right; /*on the bottom right of the diamond*/
+}
+#sellButton:hover {
+  background-color: rgb(234, 49, 141);
+  box-shadow: black 2px 2px 5px;
+  color: white;
+  text-shadow: black 5px 3px 8px;
+  border: 1px solid black;
+}
